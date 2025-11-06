@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<head>
+    <style>
+        body {
+            background-color: #26282B;
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+            padding-top: 30px
+        }
+
+        canvas {
+
+            border: 1vw solid #90B8F8;
+            background-color: #5F85DB;
+            height: 400px;
+            width: 400px;
+            align-self: center;
+            transition: all 1s ease-in-out;
+            border-radius: 13px;
+            cursor: crosshair
+        }
+
+        .button {
+            display: flex;
+            justify-content: center;
+            gap: 60px
+        }
+
+        button {
+            transform: scale(1.9);
+            border-radius: 3px;
+            background-color: #353941;
+            border: 3px solid #46494e;
+            color: red;
+            transition: transform, 0.15s ease-in-out
+        }
+
+        button:hover {
+
+            transform: scale(2.1);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<html>
+
+<body>
+    <canvas id="canvas1" height="400" width="400"></canvas>
+    <div class="button">
+        <button id=rock>🪨</button>
+        <button id="paper">🧻</button>
+        <button id="scissors">✂️</button>
+    </div>
+
+    <script src="rps.js"></script>
+</body>
+
+</html>
